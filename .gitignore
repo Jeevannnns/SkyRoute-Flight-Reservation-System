@@ -1,0 +1,21 @@
+# Compiled files
+*.class
+*.jar
+*.war
+build/
+target/
+bin/
+
+# Eclipse configuration
+.project
+.classpath
+.settings/
+
+# Local configuration and secrets
+.env
+.env.*
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
